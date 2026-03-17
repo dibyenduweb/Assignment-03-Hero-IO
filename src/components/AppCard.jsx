@@ -15,7 +15,7 @@ export default function AppCard({ app }) {
       className="bg-white rounded-xl border border-gray-200 overflow-hidden cursor-pointer hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 group"
     >
       {/* Image */}
-      <div className="aspect-[3/4] bg-gray-200 overflow-hidden">
+      <div className="aspect-[4/4] bg-gray-200 overflow-hidden">
         <img
           src={app.image}
           alt={app.title}

@@ -1,11 +1,10 @@
 export const appsData = [
   {
     id: 1,
-    image: "https://placehold.co/300x300/1a73e8/white?text=Forest",
+    image: "https://i.ibb.co/99F8jC03/demo-app-2.webp",
     title: "Forest: Focus For Productivity",
     companyName: "Seekrtech",
-    description:
-      "Forest is a unique productivity app that helps you stay focused by growing virtual trees. Plant a seed, set a timer, and watch your tree grow as you work. If you leave the app, your tree withers. Over time, you grow a forest that reflects your productivity. The app also integrates with real tree planting programs, so your digital focus translates into real-world environmental impact. It's a beautiful blend of gamification and mindfulness that transforms how you approach work and concentration. The app includes detailed statistics on your focus sessions, helping you understand your productivity patterns and improve over time.\n\nForest also features a social mode where friends can grow trees together, making productivity a shared experience. You can set goals, track streaks, and earn coins to unlock different tree species. The app supports white noise and ambient sounds to help you concentrate, and it includes a task manager to organize your work sessions. Whether you're a student, professional, or anyone who struggles with phone addiction, Forest provides a gentle but effective way to reclaim your time and focus.\n\nThe premium version unlocks additional features like detailed analytics, more tree species, and the ability to plant real trees through the app's partnership with Trees for the Future. With over 9 million downloads, Forest has become one of the most popular productivity apps worldwide, praised for its elegant design and effective approach to building better habits.",
+    description: "Forest is a unique productivity app that helps you stay focused by growing virtual trees. Plant a seed, set a timer, and watch your tree grow as you work. If you leave the app, your tree withers. Over time, you grow a forest that reflects your productivity. The app also integrates with real tree planting programs, so your digital focus translates into real-world environmental impact. It's a beautiful blend of gamification and mindfulness that transforms how you approach work and concentration. The app includes detailed statistics on your focus sessions, helping you understand your productivity patterns and improve over time.\n\nForest also features a social mode where friends can grow trees together, making productivity a shared experience. You can set goals, track streaks, and earn coins to unlock different tree species. The app supports white noise and ambient sounds to help you concentrate, and it includes a task manager to organize your work sessions. Whether you're a student, professional, or anyone who struggles with phone addiction, Forest provides a gentle but effective way to reclaim your time and focus.\n\nThe premium version unlocks additional features like detailed analytics, more tree species, and the ability to plant real trees through the app's partnership with Trees for the Future. With over 9 million downloads, Forest has become one of the most popular productivity apps worldwide, praised for its elegant design and effective approach to building better habits.",
     size: 258,
     reviews: 45000,
     ratingAvg: 4.8,
@@ -20,11 +19,10 @@ export const appsData = [
   },
   {
     id: 2,
-    image: "https://placehold.co/300x300/0d47a1/white?text=SmPlan",
+    image: "https://i.ibb.co/pvv6XPQj/demo-app-6.webp",
     title: "SmPlan:ToDo List With Reminder",
     companyName: "productive.io",
-    description:
-      "This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.\n\nA unique feature of this app is the integration of task lists with timers. You can assign each task to a specific Pomodoro session, making your schedule more structured. The built-in analytics show not only how much time you've worked but also which tasks consumed the most energy. This allows you to reflect on your efficiency and adjust your workflow accordingly. The app also includes optional background sounds such as white noise, nature sounds, or instrumental music to create a distraction-free atmosphere.\n\nFor people who struggle with procrastination, the app provides motivational streaks and achievements. Completing multiple Pomodoro sessions unlocks milestones, giving a sense of accomplishment. This gamified approach makes focusing more engaging and less like a chore. Whether you're studying for exams, coding, writing, or handling office work, the app adapts to your routine. By combining focus tracking, task management, and motivational tools, this Pomodoro app ensures that you not only work harder but also smarter. It is a personal trainer for your brain, keeping you disciplined, refreshed, and productive throughout the day.",
+    description: "This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.\n\nA unique feature of this app is the integration of task lists with timers. You can assign each task to a specific Pomodoro session, making your schedule more structured. The built-in analytics show not only how much time you've worked but also which tasks consumed the most energy. This allows you to reflect on your efficiency and adjust your workflow accordingly. The app also includes optional background sounds such as white noise, nature sounds, or instrumental music to create a distraction-free atmosphere.\n\nFor people who struggle with procrastination, the app provides motivational streaks and achievements. Completing multiple Pomodoro sessions unlocks milestones, giving a sense of accomplishment. This gamified approach makes focusing more engaging and less like a chore. Whether you're studying for exams, coding, writing, or handling office work, the app adapts to your routine. By combining focus tracking, task management, and motivational tools, this Pomodoro app ensures that you not only work harder but also smarter. It is a personal trainer for your brain, keeping you disciplined, refreshed, and productive throughout the day.",
     size: 291,
     reviews: 54000,
     ratingAvg: 4.9,
@@ -39,11 +37,10 @@ export const appsData = [
   },
   {
     id: 3,
-    image: "https://placehold.co/300x300/00897b/white?text=FLIP",
+    image: "https://i.ibb.co/XZfTTLb9/demo-app-4.webp",
     title: "FLIP - Focus Timer For Study",
     companyName: "FlipStudy Inc.",
-    description:
-      "FLIP is an innovative focus timer app designed specifically for students. Simply flip your phone face-down to start a timer and keep yourself from checking social media. The app tracks how long you study and rewards you with streaks and achievements. It features group study mode where you can compete with friends to see who studies the longest. The clean interface shows your daily and weekly study statistics, helping you build consistent study habits.\n\nThe app includes a variety of ambient sounds specially curated for studying, from coffee shop ambience to rain sounds. You can customize your study sessions with different timer modes including Pomodoro, custom intervals, or free study mode. FLIP syncs across devices so your study data is always up to date.\n\nWith its social features, you can join study groups and keep each other accountable. The leaderboard shows who in your group is studying the most, creating healthy competition. FLIP has helped millions of students worldwide improve their focus and achieve better academic results.",
+    description: "FLIP is an innovative focus timer app designed specifically for students. Simply flip your phone face-down to start a timer and keep yourself from checking social media. The app tracks how long you study and rewards you with streaks and achievements. It features group study mode where you can compete with friends to see who studies the longest. The clean interface shows your daily and weekly study statistics, helping you build consistent study habits.\n\nThe app includes a variety of ambient sounds specially curated for studying, from coffee shop ambience to rain sounds. You can customize your study sessions with different timer modes including Pomodoro, custom intervals, or free study mode. FLIP syncs across devices so your study data is always up to date.\n\nWith its social features, you can join study groups and keep each other accountable. The leaderboard shows who in your group is studying the most, creating healthy competition. FLIP has helped millions of students worldwide improve their focus and achieve better academic results.",
     size: 175,
     reviews: 38000,
     ratingAvg: 4.7,
@@ -58,11 +55,10 @@ export const appsData = [
   },
   {
     id: 4,
-    image: "https://placehold.co/300x300/e65100/white?text=Pomocat",
+    image: "https://i.ibb.co/jZWYRZfY/demo-app-1.webp",
     title: "Pomocat - Cute Pomodoro Timer",
     companyName: "CatApps Studio",
-    description:
-      "Pomocat brings a delightful twist to the classic Pomodoro technique with an adorable cat companion that keeps you company during your focus sessions. Watch your cat react to your productivity - it gets happy when you complete sessions and sad when you get distracted. The app features charming animations and a warm, inviting color palette that makes work feel less daunting.\n\nBeyond the cute visuals, Pomocat is a fully-featured productivity tool with customizable timer settings, task management, and detailed statistics. The app tracks your focus patterns and provides insights on your most productive times of day. You can set daily goals and the app sends encouraging notifications to keep you on track.\n\nThe app includes a shop where you can unlock new cat characters, backgrounds, and accessories using coins earned through completed focus sessions. This gamification element adds an extra layer of motivation to stay productive. Pomocat is perfect for people who want a more playful and less clinical approach to productivity.",
+    description: "Pomocat brings a delightful twist to the classic Pomodoro technique with an adorable cat companion that keeps you company during your focus sessions. Watch your cat react to your productivity - it gets happy when you complete sessions and sad when you get distracted. The app features charming animations and a warm, inviting color palette that makes work feel less daunting.\n\nBeyond the cute visuals, Pomocat is a fully-featured productivity tool with customizable timer settings, task management, and detailed statistics. The app tracks your focus patterns and provides insights on your most productive times of day. You can set daily goals and the app sends encouraging notifications to keep you on track.\n\nThe app includes a shop where you can unlock new cat characters, backgrounds, and accessories using coins earned through completed focus sessions. This gamification element adds an extra layer of motivation to stay productive. Pomocat is perfect for people who want a more playful and less clinical approach to productivity.",
     size: 203,
     reviews: 29000,
     ratingAvg: 4.6,
@@ -77,11 +73,10 @@ export const appsData = [
   },
   {
     id: 5,
-    image: "https://placehold.co/300x300/6a1b9a/white?text=TimePlan",
+    image: "https://i.ibb.co/VWTjfQWv/demo-app-5.webp",
     title: "Time Planner: Schedule & Tasks",
     companyName: "TimeWise Labs",
-    description:
-      "Time Planner is a comprehensive scheduling and task management app that helps you organize your entire day efficiently. With its intuitive calendar interface, you can block out time for different activities, set priorities, and ensure you make the most of every hour. The app integrates with your phone's calendar and can import events from Google Calendar, Apple Calendar, and other services.\n\nThe task management system allows you to create detailed to-do lists with subtasks, deadlines, and priority levels. You can categorize tasks by project or context, making it easy to see what needs to be done for each area of your life. The app's smart scheduling feature can automatically suggest optimal times for your tasks based on your availability and priorities.\n\nTime Planner includes detailed productivity analytics that show how you're spending your time across different categories. This insight helps you identify time sinks and reallocate your hours more effectively. The app also includes a habit tracker, helping you build and maintain positive routines alongside your task management.",
+    description: "Time Planner is a comprehensive scheduling and task management app that helps you organize your entire day efficiently. With its intuitive calendar interface, you can block out time for different activities, set priorities, and ensure you make the most of every hour. The app integrates with your phone's calendar and can import events from Google Calendar, Apple Calendar, and other services.\n\nThe task management system allows you to create detailed to-do lists with subtasks, deadlines, and priority levels. You can categorize tasks by project or context, making it easy to see what needs to be done for each area of your life. The app's smart scheduling feature can automatically suggest optimal times for your tasks based on your availability and priorities.\n\nTime Planner includes detailed productivity analytics that show how you're spending your time across different categories. This insight helps you identify time sinks and reallocate your hours more effectively. The app also includes a habit tracker, helping you build and maintain positive routines alongside your task management.",
     size: 312,
     reviews: 41000,
     ratingAvg: 4.5,
@@ -96,11 +91,10 @@ export const appsData = [
   },
   {
     id: 6,
-    image: "https://placehold.co/300x300/2e7d32/white?text=Habits",
+    image: "https://i.ibb.co/pvv6XPQj/demo-app-6.webp",
     title: "Morning Habits - Daily Routine",
     companyName: "HabitForge",
-    description:
-      "Morning Habits is the ultimate app for building a powerful morning routine. Research shows that the first hour of your day sets the tone for everything that follows. This app helps you design, track, and stick to a morning routine that aligns with your goals and values. Whether you want to meditate, exercise, journal, or simply drink water before coffee, Morning Habits makes it easy.\n\nThe app uses behavioral science principles to help habits stick. It tracks your streaks, sends gentle reminders, and celebrates your milestones. The visual progress tracking gives you a satisfying overview of your consistency over time. You can also join community challenges and share your routines with friends for accountability.\n\nMorning Habits includes a library of pre-built routine templates from productivity experts, athletes, and successful entrepreneurs. You can customize these templates or build your own from scratch. The app also includes a journal feature where you can reflect on your mornings and track how your routine affects your mood and productivity throughout the day.",
+    description: "Morning Habits is the ultimate app for building a powerful morning routine. Research shows that the first hour of your day sets the tone for everything that follows. This app helps you design, track, and stick to a morning routine that aligns with your goals and values. Whether you want to meditate, exercise, journal, or simply drink water before coffee, Morning Habits makes it easy.\n\nThe app uses behavioral science principles to help habits stick. It tracks your streaks, sends gentle reminders, and celebrates your milestones. The visual progress tracking gives you a satisfying overview of your consistency over time. You can also join community challenges and share your routines with friends for accountability.\n\nMorning Habits includes a library of pre-built routine templates from productivity experts, athletes, and successful entrepreneurs. You can customize these templates or build your own from scratch. The app also includes a journal feature where you can reflect on your mornings and track how your routine affects your mood and productivity throughout the day.",
     size: 189,
     reviews: 33000,
     ratingAvg: 4.4,
@@ -115,11 +109,10 @@ export const appsData = [
   },
   {
     id: 7,
-    image: "https://placehold.co/300x300/b71c1c/white?text=FocusPlant",
+    image: "https://i.ibb.co/99F8jC03/demo-app-2.webp",
     title: "Focus Plant: Pomodoro Forest",
     companyName: "GreenMind Apps",
-    description:
-      "Focus Plant combines the Pomodoro technique with a virtual garden that grows as you stay productive. Each completed focus session plants a new seed in your garden. The longer your sessions and the more consistent your work, the more beautiful and diverse your garden becomes. It's a wonderful visual metaphor for the growth that comes from consistent effort.\n\nThe app features over 100 different plants and trees that you can unlock, each with its own growing animation. The garden view is a peaceful, rewarding space that motivates you to keep working. You can also visit friends' gardens and see how their productivity is reflected in their plant collection.\n\nFocus Plant includes all the standard Pomodoro features: customizable work and break intervals, task management, and detailed statistics. The app also has a focus music player with calming nature sounds and lo-fi beats. Special seasonal events introduce limited edition plants that can only be unlocked during certain times of year.",
+    description: "Focus Plant combines the Pomodoro technique with a virtual garden that grows as you stay productive. Each completed focus session plants a new seed in your garden. The longer your sessions and the more consistent your work, the more beautiful and diverse your garden becomes. It's a wonderful visual metaphor for the growth that comes from consistent effort.\n\nThe app features over 100 different plants and trees that you can unlock, each with its own growing animation. The garden view is a peaceful, rewarding space that motivates you to keep working. You can also visit friends' gardens and see how their productivity is reflected in their plant collection.\n\nFocus Plant includes all the standard Pomodoro features: customizable work and break intervals, task management, and detailed statistics. The app also has a focus music player with calming nature sounds and lo-fi beats. Special seasonal events introduce limited edition plants that can only be unlocked during certain times of year.",
     size: 234,
     reviews: 27000,
     ratingAvg: 4.6,
@@ -134,11 +127,10 @@ export const appsData = [
   },
   {
     id: 8,
-    image: "https://placehold.co/300x300/1565c0/white?text=Alarmy",
+    image: "https://cdn-icons-png.flaticon.com/512/6853/6853059.png",
     title: "Alarmy - Alarm Clock & Sleep",
     companyName: "Delight Room",
-    description:
-      "Alarmy is the world's most annoying alarm clock app - and that's exactly why millions love it. Unlike regular alarms that you can dismiss with a tap, Alarmy requires you to complete a task to turn it off. Options include solving math problems, scanning a QR code, shaking your phone vigorously, or taking a photo of a specific object like your bathroom sink.\n\nBeyond the wake-up features, Alarmy includes a comprehensive sleep tracking system that monitors your sleep quality using your phone's sensors. The app provides detailed analysis of your sleep stages, snoring detection, and personalized recommendations for improving your sleep. The smart alarm feature wakes you during your lightest sleep phase within a set time window, so you always wake up feeling refreshed.\n\nAlarmy also includes a bedtime reminder system that helps you maintain a consistent sleep schedule. The app tracks your sleep debt and shows you the cumulative effect of sleep deprivation over time. With over 4 million downloads, Alarmy has become the go-to solution for heavy sleepers and anyone who wants to optimize their sleep and wake-up routine.",
+    description: "Alarmy is the world's most annoying alarm clock app - and that's exactly why millions love it. Unlike regular alarms that you can dismiss with a tap, Alarmy requires you to complete a task to turn it off. Options include solving math problems, scanning a QR code, shaking your phone vigorously, or taking a photo of a specific object like your bathroom sink.\n\nBeyond the wake-up features, Alarmy includes a comprehensive sleep tracking system that monitors your sleep quality using your phone's sensors. The app provides detailed analysis of your sleep stages, snoring detection, and personalized recommendations for improving your sleep. The smart alarm feature wakes you during your lightest sleep phase within a set time window, so you always wake up feeling refreshed.\n\nAlarmy also includes a bedtime reminder system that helps you maintain a consistent sleep schedule. The app tracks your sleep debt and shows you the cumulative effect of sleep deprivation over time. With over 4 million downloads, Alarmy has become the go-to solution for heavy sleepers and anyone who wants to optimize their sleep and wake-up routine.",
     size: 156,
     reviews: 52000,
     ratingAvg: 4.3,
@@ -153,11 +145,10 @@ export const appsData = [
   },
   {
     id: 9,
-    image: "https://placehold.co/300x300/f57f17/white?text=Notion",
+    image: "https://cdn-icons-png.flaticon.com/512/6919/6919207.png",
     title: "Notion - Notes & Docs",
     companyName: "Notion Labs",
-    description:
-      "Notion is the all-in-one workspace where you can write, plan, collaborate and get organized. It gives you all the tools you need in one place: notes, docs, wikis, databases, and project management. The flexible block-based editor lets you create any kind of document you can imagine, from simple notes to complex databases.\n\nNotion's database features are particularly powerful. You can create tables, kanban boards, calendars, and galleries that all connect to the same underlying data. This makes it perfect for project management, content planning, customer tracking, or any workflow that benefits from multiple views of the same information.\n\nThe collaboration features make Notion an excellent tool for teams. You can share pages and databases with team members, assign tasks, leave comments, and work together in real time. The template gallery includes hundreds of ready-to-use templates for everything from meeting notes to product roadmaps.",
+    description: "Notion is the all-in-one workspace where you can write, plan, collaborate and get organized. It gives you all the tools you need in one place: notes, docs, wikis, databases, and project management. The flexible block-based editor lets you create any kind of document you can imagine, from simple notes to complex databases.\n\nNotion's database features are particularly powerful. You can create tables, kanban boards, calendars, and galleries that all connect to the same underlying data. This makes it perfect for project management, content planning, customer tracking, or any workflow that benefits from multiple views of the same information.\n\nThe collaboration features make Notion an excellent tool for teams. You can share pages and databases with team members, assign tasks, leave comments, and work together in real time. The template gallery includes hundreds of ready-to-use templates for everything from meeting notes to product roadmaps.",
     size: 445,
     reviews: 89000,
     ratingAvg: 4.7,
@@ -172,11 +163,10 @@ export const appsData = [
   },
   {
     id: 10,
-    image: "https://placehold.co/300x300/4527a0/white?text=Todoist",
+    image: "https://i.ibb.co/pvv6XPQj/demo-app-6.webp",
     title: "Todoist: To-Do List & Planner",
     companyName: "Doist Inc.",
-    description:
-      "Todoist is a powerful task manager that helps you organize your work and life. With its natural language input, you can add tasks quickly by typing 'Meeting with team tomorrow at 2pm' and Todoist automatically sets the date and time. The app supports projects, labels, and filters to help you organize tasks exactly the way you want.\n\nThe priority levels and deadline system helps you focus on what matters most. Todoist's Karma system tracks your productivity trends over time and rewards you for completing tasks on schedule. The app integrates with over 60 tools including Google Calendar, Slack, and Gmail, making it a central hub for all your tasks.\n\nTodoist for Teams allows collaboration on shared projects with task assignments, comments, and file attachments. The activity log keeps track of all changes, so teams stay aligned. Whether you're managing a complex project or just your daily to-dos, Todoist adapts to your needs.",
+    description: "Todoist is a powerful task manager that helps you organize your work and life. With its natural language input, you can add tasks quickly by typing 'Meeting with team tomorrow at 2pm' and Todoist automatically sets the date and time. The app supports projects, labels, and filters to help you organize tasks exactly the way you want.\n\nThe priority levels and deadline system helps you focus on what matters most. Todoist's Karma system tracks your productivity trends over time and rewards you for completing tasks on schedule. The app integrates with over 60 tools including Google Calendar, Slack, and Gmail, making it a central hub for all your tasks.\n\nTodoist for Teams allows collaboration on shared projects with task assignments, comments, and file attachments. The activity log keeps track of all changes, so teams stay aligned. Whether you're managing a complex project or just your daily to-dos, Todoist adapts to your needs.",
     size: 278,
     reviews: 76000,
     ratingAvg: 4.8,
@@ -191,11 +181,10 @@ export const appsData = [
   },
   {
     id: 11,
-    image: "https://placehold.co/300x300/00695c/white?text=Headspace",
+    image: "https://i.ibb.co/VWTjfQWv/demo-app-5.webp",
     title: "Headspace: Meditation & Sleep",
     companyName: "Headspace Inc.",
-    description:
-      "Headspace makes meditation and mindfulness accessible to everyone. With hundreds of guided meditations, sleep sounds, and mindfulness exercises, the app helps you reduce stress, improve focus, and sleep better. The beginner's course takes you through the basics of meditation in just a few minutes a day, making it easy to build a consistent practice.\n\nThe sleep section includes sleepcasts, sleep sounds, and wind-down exercises designed to help you transition from the busyness of the day to a peaceful night's sleep. The focus music section offers music and sounds specifically designed to help you concentrate during work or study sessions.\n\nHeadspace tracks your meditation streak and progress, providing insights into how your practice is affecting your stress levels and mood. The app also includes specific programs for managing anxiety, improving relationships, and boosting athletic performance. Corporate wellness programs through Headspace for Work have helped thousands of companies improve employee wellbeing.",
+    description: "Headspace makes meditation and mindfulness accessible to everyone. With hundreds of guided meditations, sleep sounds, and mindfulness exercises, the app helps you reduce stress, improve focus, and sleep better. The beginner's course takes you through the basics of meditation in just a few minutes a day, making it easy to build a consistent practice.\n\nThe sleep section includes sleepcasts, sleep sounds, and wind-down exercises designed to help you transition from the busyness of the day to a peaceful night's sleep. The focus music section offers music and sounds specifically designed to help you concentrate during work or study sessions.\n\nHeadspace tracks your meditation streak and progress, providing insights into how your practice is affecting your stress levels and mood. The app also includes specific programs for managing anxiety, improving relationships, and boosting athletic performance. Corporate wellness programs through Headspace for Work have helped thousands of companies improve employee wellbeing.",
     size: 389,
     reviews: 94000,
     ratingAvg: 4.9,
@@ -210,11 +199,10 @@ export const appsData = [
   },
   {
     id: 12,
-    image: "https://placehold.co/300x300/c62828/white?text=Calm",
+    image: "https://play-lh.googleusercontent.com/glCClDahzpV_scyd5nbkmVeRXUZ3P8I27AZ4xlqcMfbiHvWM4CAHNdeeXg1jWH5I6jjjztYBhbdF9JhzsrSw=w240-h480-rw",
     title: "Calm - Sleep & Meditation",
     companyName: "Calm.com Inc.",
-    description:
-      "Calm is the #1 app for sleep, meditation and relaxation. With tens of millions of downloads worldwide, Calm has become the go-to tool for people looking to reduce anxiety, improve sleep quality, and build mindfulness into their daily lives. The app features daily meditations, sleep stories narrated by celebrities, and a vast library of calming music and nature sounds.\n\nThe Sleep Stories feature is one of Calm's most popular offerings. These are original stories specifically designed to help you drift off to sleep, narrated by soothing voices and accompanied by ambient sounds. The stories range from fantasy adventures to nature journeys, all with a pace and content designed to quiet your mind.\n\nCalm's breathing exercises and body scan meditations are perfect for stress relief throughout the day. The app tracks your mindfulness minutes and streaks, helping you build a consistent practice. Special programs for anxiety, focus, and relationships provide targeted support for specific mental health goals.",
+    description: "Calm is the #1 app for sleep, meditation and relaxation. With tens of millions of downloads worldwide, Calm has become the go-to tool for people looking to reduce anxiety, improve sleep quality, and build mindfulness into their daily lives. The app features daily meditations, sleep stories narrated by celebrities, and a vast library of calming music and nature sounds.\n\nThe Sleep Stories feature is one of Calm's most popular offerings. These are original stories specifically designed to help you drift off to sleep, narrated by soothing voices and accompanied by ambient sounds. The stories range from fantasy adventures to nature journeys, all with a pace and content designed to quiet your mind.\n\nCalm's breathing exercises and body scan meditations are perfect for stress relief throughout the day. The app tracks your mindfulness minutes and streaks, helping you build a consistent practice. Special programs for anxiety, focus, and relationships provide targeted support for specific mental health goals.",
     size: 412,
     reviews: 110000,
     ratingAvg: 4.8,
@@ -229,11 +217,10 @@ export const appsData = [
   },
   {
     id: 13,
-    image: "https://placehold.co/300x300/283593/white?text=Any.do",
+    image: "https://cdn-icons-png.flaticon.com/512/9926/9926396.png",
     title: "Any.do: To-do List & Calendar",
     companyName: "Any.do Inc.",
-    description:
-      "Any.do is a beautifully designed task manager and calendar app that helps you stay on top of everything in your life. The clean, intuitive interface makes it easy to capture tasks, organize them into lists, and schedule them on your calendar. The unique daily planner feature guides you through your day, helping you prioritize what matters most.\n\nThe Focus Mode in Any.do helps you concentrate on one task at a time, blocking distractions and keeping you in the zone. The app integrates seamlessly with your existing calendar apps, email, and smart home devices, creating a unified system for managing your time and tasks.\n\nAny.do for Teams enables collaboration with shared lists, task assignments, and real-time updates. The WhatsApp integration lets you add tasks directly from conversations, making it easy to capture action items without leaving your chat app. Any.do works across all your devices, ensuring your tasks are always with you.",
+    description: "Any.do is a beautifully designed task manager and calendar app that helps you stay on top of everything in your life. The clean, intuitive interface makes it easy to capture tasks, organize them into lists, and schedule them on your calendar. The unique daily planner feature guides you through your day, helping you prioritize what matters most.\n\nThe Focus Mode in Any.do helps you concentrate on one task at a time, blocking distractions and keeping you in the zone. The app integrates seamlessly with your existing calendar apps, email, and smart home devices, creating a unified system for managing your time and tasks.\n\nAny.do for Teams enables collaboration with shared lists, task assignments, and real-time updates. The WhatsApp integration lets you add tasks directly from conversations, making it easy to capture action items without leaving your chat app. Any.do works across all your devices, ensuring your tasks are always with you.",
     size: 198,
     reviews: 48000,
     ratingAvg: 4.5,
@@ -248,11 +235,10 @@ export const appsData = [
   },
   {
     id: 14,
-    image: "https://placehold.co/300x300/6d4c41/white?text=Bear",
+    image: "https://cdn-icons-png.flaticon.com/512/6919/6919207.png",
     title: "Bear - Markdown Notes App",
     companyName: "Shiny Frog Ltd.",
-    description:
-      "Bear is a beautiful, flexible writing app for crafting notes and prose. With its clean design and powerful features, Bear strikes the perfect balance between simplicity and functionality. The app uses a tagging system instead of folders, making it easy to organize notes in a flexible, cross-referenced way.\n\nBear's Markdown support means your notes look great and are portable - you can export to PDF, Word, HTML, and many other formats. The app includes a rich set of formatting options accessible through a handy toolbar, making it easy to structure your writing without remembering Markdown syntax.\n\nThe focus mode removes all distractions, showing only your text on a clean canvas. Bear syncs across all your Apple devices through iCloud, ensuring your notes are always available. The custom themes and fonts let you personalize your writing environment to match your style and preferences.",
+    description: "Bear is a beautiful, flexible writing app for crafting notes and prose. With its clean design and powerful features, Bear strikes the perfect balance between simplicity and functionality. The app uses a tagging system instead of folders, making it easy to organize notes in a flexible, cross-referenced way.\n\nBear's Markdown support means your notes look great and are portable - you can export to PDF, Word, HTML, and many other formats. The app includes a rich set of formatting options accessible through a handy toolbar, making it easy to structure your writing without remembering Markdown syntax.\n\nThe focus mode removes all distractions, showing only your text on a clean canvas. Bear syncs across all your Apple devices through iCloud, ensuring your notes are always available. The custom themes and fonts let you personalize your writing environment to match your style and preferences.",
     size: 167,
     reviews: 31000,
     ratingAvg: 4.7,
@@ -267,11 +253,10 @@ export const appsData = [
   },
   {
     id: 15,
-    image: "https://placehold.co/300x300/37474f/white?text=Obsidian",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53ulTOfxmb_RBGwfFw-AOFGo0pYdnaaf_dQ&s",
     title: "Obsidian - Connected Notes",
     companyName: "Obsidian.md",
-    description:
-      "Obsidian is a powerful knowledge management app that treats your notes as a network of interconnected ideas. The unique bidirectional linking feature lets you connect notes to each other, creating a personal knowledge base that grows and evolves with your thinking. The graph view shows you a visual map of all your notes and their connections.\n\nObsidian stores your notes as plain Markdown files on your device, giving you full ownership of your data. This means your notes can be opened with any text editor and will be accessible even without the Obsidian app. The plugin ecosystem offers hundreds of community-built extensions that add features from spaced repetition to full-featured kanban boards.\n\nThe daily notes feature helps you capture your thoughts and tasks each day, creating a chronological record of your thinking over time. Obsidian's canvas feature lets you arrange notes spatially on an infinite canvas, perfect for brainstorming and visual thinking. Whether you're a student, researcher, or knowledge worker, Obsidian transforms how you capture and connect ideas.",
+    description: "Obsidian is a powerful knowledge management app that treats your notes as a network of interconnected ideas. The unique bidirectional linking feature lets you connect notes to each other, creating a personal knowledge base that grows and evolves with your thinking. The graph view shows you a visual map of all your notes and their connections.\n\nObsidian stores your notes as plain Markdown files on your device, giving you full ownership of your data. This means your notes can be opened with any text editor and will be accessible even without the Obsidian app. The plugin ecosystem offers hundreds of community-built extensions that add features from spaced repetition to full-featured kanban boards.\n\nThe daily notes feature helps you capture your thoughts and tasks each day, creating a chronological record of your thinking over time. Obsidian's canvas feature lets you arrange notes spatially on an infinite canvas, perfect for brainstorming and visual thinking. Whether you're a student, researcher, or knowledge worker, Obsidian transforms how you capture and connect ideas.",
     size: 223,
     reviews: 42000,
     ratingAvg: 4.8,
@@ -286,11 +271,10 @@ export const appsData = [
   },
   {
     id: 16,
-    image: "https://placehold.co/300x300/1b5e20/white?text=Streaks",
+    image: "https://png.pngtree.com/png-clipart/20221208/ourmid/pngtree-yellow-habit-tracker-png-image_6516966.png",
     title: "Streaks - Habit Tracker",
     companyName: "Crunchy Bagel",
-    description:
-      "Streaks is the award-winning habit tracker that helps you build good habits and break bad ones. The app lets you track up to 12 tasks per day, with beautiful visual representations of your streaks and progress. The simple, elegant interface makes it easy to check off tasks and stay motivated through the power of consecutive streaks.\n\nThe app integrates deeply with Apple Health, allowing you to track health-related habits like steps, workouts, mindfulness minutes, and sleep automatically. The Siri integration lets you check off habits with just your voice, making it even easier to maintain your routine.\n\nStreaks' unique negative tracking feature lets you track bad habits you're trying to break, like smoking or excessive screen time. The widget collection provides beautiful home screen widgets that remind you of your habits and show your current streaks at a glance. The app has won multiple Apple Design Awards for its outstanding user experience.",
+    description: "Streaks is the award-winning habit tracker that helps you build good habits and break bad ones. The app lets you track up to 12 tasks per day, with beautiful visual representations of your streaks and progress. The simple, elegant interface makes it easy to check off tasks and stay motivated through the power of consecutive streaks.\n\nThe app integrates deeply with Apple Health, allowing you to track health-related habits like steps, workouts, mindfulness minutes, and sleep automatically. The Siri integration lets you check off habits with just your voice, making it even easier to maintain your routine.\n\nStreaks' unique negative tracking feature lets you track bad habits you're trying to break, like smoking or excessive screen time. The widget collection provides beautiful home screen widgets that remind you of your habits and show your current streaks at a glance. The app has won multiple Apple Design Awards for its outstanding user experience.",
     size: 145,
     reviews: 36000,
     ratingAvg: 4.9,
